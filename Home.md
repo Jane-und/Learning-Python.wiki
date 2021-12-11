@@ -1,7 +1,7 @@
 # Some Errors and Solutions 
 
 Here I will summarize some of the errors I encounter when I learn Python, just in case I may forget them. 
-* I currently use Mac OS.
+* I currently use macOS.
 
 
 ### Error (PyCharm): Certificate 
